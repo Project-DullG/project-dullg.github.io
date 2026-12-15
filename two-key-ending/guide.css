@@ -1,0 +1,45 @@
+/* QR 안내와 영상의 공통 터치 영역 */
+.quick {line-height:1.65}
+.quick h1 {margin:8px 0 20px}
+.quick .eyebrow {margin-top:24px;color:#a13c32}
+.quick h2 {font-size:23px;letter-spacing:-.035em;margin:32px 0 12px}
+.quick h3 {font-size:18px;margin:0 0 6px}
+.quick em {font-style:normal;font-size:16px;color:#a13c32;margin-right:6px}
+.quick p {margin:0 0 14px}
+.quick section,.video-guide [id] {scroll-margin-top:14px}
+.quick .jumps {display:flex;background:var(--ink);color:white;font-weight:700;font-size:15px}
+.jumps a {flex:1;text-decoration:none;text-align:center;padding:13px 2px}
+.jumps a+a {border-left:1px solid #667686}
+.paths,.levels {display:grid;gap:12px}
+.paths {grid-template-columns:1fr 1fr}
+.paths section,.levels section {padding:14px 18px;background:var(--paper);border-top:2px solid var(--ink)}
+.paths a {display:flex;justify-content:space-between;align-items:center;gap:6px;min-height:47px;border-top:1px solid var(--line);text-decoration:none;font-weight:700}
+.paths small {font-weight:500;color:#526472;font-variant-numeric:tabular-nums}
+.quick table {width:100%;border-collapse:collapse;background:var(--paper);margin:14px 0;font-size:16px;line-height:1.5;font-variant-numeric:tabular-nums}
+.quick th,.quick td {border-bottom:1px solid var(--line);padding:12px 4px;text-align:center}
+.quick thead {background:#dfe6e6}
+.quick .note {padding:14px 16px;font-size:16px}
+.quick summary {cursor:pointer;font-weight:700;color:#83372d;padding:16px 12px;background:#f4e3dc}
+.quick summary:focus-visible {outline:3px solid var(--accent);outline-offset:3px}
+.quick .total {padding:14px 16px;background:var(--paper);border-top:2px solid var(--ink)}
+.total b {display:block;font-size:20px}
+.levels p {color:#963e33;font-weight:700;margin-bottom:5px}
+.quick .actions {gap:8px;margin:16px 0}
+.quick .btn {font-size:15px;padding:12px 14px}
+.video-guide .prep {border-bottom:1px solid var(--line);padding-bottom:10px}
+.video-guide .prep h2,.video-guide #rules {margin-top:24px}
+.video-guide .video-nav a {display:inline-flex;align-items:center;min-height:44px}
+@media (hover:hover) { .paths a:hover,.jumps a:hover {text-decoration:underline} }
+@media(max-width:670px){
+  .paths {grid-template-columns:1fr}
+  .paths section {padding:12px 16px 6px}
+  .quick table {font-size:14px;letter-spacing:-.025em}
+  .quick h2 {font-size:21px;margin-top:26px}
+  .quick th,.quick td {padding:10px 2px}
+  .quick .jumps {font-size:14px}
+  .video-guide .video-nav a {padding:8px}
+  .video-guide .round-table {min-width:0;font-size:13px;line-height:1.5}
+  .video-guide .round-table td,.video-guide .round-table th {padding:7px 4px}
+  .round-table th:first-child {width:16%}
+  .round-table th:last-child {width:18%}
+}
