@@ -1,45 +1,58 @@
-/* QR 안내와 영상의 공통 터치 영역 */
+/* QR 수업 안내 */
 .quick {line-height:1.65}
-.quick h1 {margin:8px 0 20px}
-.quick .eyebrow {margin-top:24px;color:#a13c32}
-.quick h2 {font-size:23px;letter-spacing:-.035em;margin:32px 0 12px}
-.quick h3 {font-size:18px;margin:0 0 6px}
-.quick em {font-style:normal;font-size:16px;color:#a13c32;margin-right:6px}
-.quick p {margin:0 0 14px}
-.quick section,.video-guide [id] {scroll-margin-top:14px}
-.quick .jumps {display:flex;background:var(--ink);color:white;font-weight:700;font-size:15px}
-.jumps a {flex:1;text-decoration:none;text-align:center;padding:13px 2px}
+.quick h1 {font-size:clamp(25px,7vw,40px);margin:24px 0 20px;letter-spacing:-.035em}
+.quick h2 {font-size:23px;margin:32px 0 12px}
+.quick h3 {font-size:18px;margin:0 0 8px}
+.quick p {margin:0 0 12px}
+.quick section,.video-guide [id] {scroll-margin-top:16px}
+.quick .mast,.video-guide .mast {font-size:14px;font-weight:500;align-items:center;padding-top:4px}
+.quick .mast a,.video-guide .mast a {display:inline-flex;align-items:center;min-height:44px}
+.quick .footer {display:flex;justify-content:space-between;font-size:14px}
+.quick .jumps {display:flex;background:var(--ink);color:white;font-size:16px}
+.jumps a {flex:1;text-decoration:none;text-align:center;padding:12px 4px}
 .jumps a+a {border-left:1px solid #667686}
-.paths,.levels {display:grid;gap:12px}
-.paths {grid-template-columns:1fr 1fr}
-.paths section,.levels section {padding:14px 18px;background:var(--paper);border-top:2px solid var(--ink)}
-.paths a {display:flex;justify-content:space-between;align-items:center;gap:6px;min-height:47px;border-top:1px solid var(--line);text-decoration:none;font-weight:700}
-.paths small {font-weight:500;color:#526472;font-variant-numeric:tabular-nums}
-.quick table {width:100%;border-collapse:collapse;background:var(--paper);margin:14px 0;font-size:16px;line-height:1.5;font-variant-numeric:tabular-nums}
-.quick th,.quick td {border-bottom:1px solid var(--line);padding:12px 4px;text-align:center}
-.quick thead {background:#dfe6e6}
-.quick .note {padding:14px 16px;font-size:16px}
-.quick summary {cursor:pointer;font-weight:700;color:#83372d;padding:16px 12px;background:#f4e3dc}
+.paths {display:grid;gap:12px;grid-template-columns:1fr 1fr}
+.paths section {padding:16px 20px 4px;background:var(--paper)}
+.paths a {display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:48px;border-top:1px solid var(--line);text-decoration:none}
+.paths small {color:#526472;font-variant-numeric:tabular-nums}
+.rounds {width:100%;border-collapse:collapse;background:var(--paper);margin:16px 0;line-height:1.5;font-variant-numeric:tabular-nums}
+.rounds th,.rounds td {border-bottom:1px solid var(--line);padding:12px 4px;text-align:center;font-weight:400}
+.rounds thead {background:#dfe6e6}
+.quick .note,.video-guide .note {padding:12px 16px;font-size:16px}
+.quick summary {cursor:pointer;font-weight:600;color:#83372d;padding:16px 12px;background:#f4e3dc}
 .quick summary:focus-visible {outline:3px solid var(--accent);outline-offset:3px}
-.quick .total {padding:14px 16px;background:var(--paper);border-top:2px solid var(--ink)}
-.total b {display:block;font-size:20px}
-.levels p {color:#963e33;font-weight:700;margin-bottom:5px}
-.quick .actions {gap:8px;margin:16px 0}
-.quick .btn {font-size:15px;padding:12px 14px}
-.video-guide .prep {border-bottom:1px solid var(--line);padding-bottom:10px}
+.quick .link-card {border:0}
+.quick .link-card b {font-size:18px;font-weight:600}
+.pick {display:grid;grid-template-columns:repeat(3,1fr);margin-bottom:20px;gap:12px}
+.pick a {display:grid;gap:4px;align-items:center;grid-template-rows:auto 1fr auto;background:var(--paper);padding:16px;text-decoration:none}
+.pick span:first-child {color:#536575;font-size:15px}
+.pick strong {font-size:26px;color:#913a30;font-weight:600;font-variant-numeric:tabular-nums}
+.levels section {padding:24px 0;border-top:1px solid var(--line)}
+.levels h2 {font-size:20px;margin:0 0 12px}
+.levels .count {font-variant-numeric:tabular-nums;color:#8d352c;font-weight:600}
+.levels p:last-child,.example p {margin:0}
+.levels section:target {border-color:var(--accent)}
+.levels {border-bottom:1px solid var(--line)}
+.example {background:var(--paper);padding:16px;line-height:1.8}
+.quick .actions {gap:8px;margin:16px 0 24px}
+.quick .btn {font-size:15px;font-weight:500;padding:12px 16px}
+.video-guide .prep {border-bottom:1px solid var(--line);padding-bottom:12px}
 .video-guide .prep h2,.video-guide #rules {margin-top:24px}
 .video-guide .video-nav a {display:inline-flex;align-items:center;min-height:44px}
-@media (hover:hover) { .paths a:hover,.jumps a:hover {text-decoration:underline} }
+.video-guide .nomination-notes section {border:0}
+@media (hover:hover) { .paths a:hover,.jumps a:hover,.pick a:hover span:nth-child(2) {text-decoration:underline} }
 @media(max-width:670px){
   .paths {grid-template-columns:1fr}
-  .paths section {padding:12px 16px 6px}
-  .quick table {font-size:14px;letter-spacing:-.025em}
-  .quick h2 {font-size:21px;margin-top:26px}
-  .quick th,.quick td {padding:10px 2px}
-  .quick .jumps {font-size:14px}
+  .paths section {padding:12px 16px 4px}
+  .rounds {font-size:14px}
+  .rounds th,.rounds td {padding:10px 2px}
+  .quick h1 {margin:12px 0 16px}
+  .quick h2 {font-size:21px;margin-top:24px}
+  .pick {grid-template-columns:1fr;gap:6px;margin-bottom:16px}
+  .pick a {display:flex;gap:12px;padding:12px;line-height:1.45;font-size:15px}
+  .pick span:first-child {flex:none;font-size:14px}
+  .pick strong {margin-left:auto;flex:none;font-size:19px}
+  .levels h2 {font-size:18px;margin-top:0}
   .video-guide .video-nav a {padding:8px}
-  .video-guide .round-table {min-width:0;font-size:13px;line-height:1.5}
-  .video-guide .round-table td,.video-guide .round-table th {padding:7px 4px}
-  .round-table th:first-child {width:16%}
-  .round-table th:last-child {width:18%}
 }
+@media(max-width:374px){.pick a {gap:8px;padding:12px 8px;font-size:14px}.pick strong {font-size:17px}.rounds {font-size:13px}}
